@@ -3,6 +3,9 @@
   "version": "7.1.0",
   "description": "Shareable Logging Facade, implemented with Winston",
   "main": "dist/index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "postinstall": "npm run build",
     "deploy:publish": "npm run build && npm run test && npm publish --access public",
@@ -17,12 +20,12 @@
   "license": "MIT",
   "repository": "github:dvsa/azure-logger",
   "devDependencies": {
-    "@babel/core": "7.25.9",
-    "@babel/preset-env": "7.25.9",
-    "@babel/preset-typescript": "7.25.9",
+    "@babel/core": "7.29.19",
+    "@babel/preset-env": "7.29.17",
+    "@babel/preset-typescript": "7.29.17",
     "@dvsa/eslint-config-ts": "3.0.1",
     "@types/jest": "25.2.3",
-    "@types/node": "^20.19.43",
+    "@types/node": "^22.20.8",
     "@types/uuid": "8.3.0",
     "babel-jest": "29.7.0",
     "jest": "28.0.3",
@@ -31,7 +34,7 @@
   },
   "dependencies": {
     "@azure/functions": "4.13.0",
-    "@azure/identity": "4.13.2",
+    "@azure/identity": "4.14.1",
     "applicationinsights": "2.9.8",
     "winston": "3.7.2",
     "winston-transport": "4.5.0"
